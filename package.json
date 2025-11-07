@@ -1,0 +1,26 @@
+{
+  "name": "e04-sb01-revisions-cyno-clock-jonaydan",
+  "version": "1.0.0",
+  "description": "## Présentation",
+  "main": "cynoclock.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+    
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/O-clock-Falun/E04-SB01-revisions-cyno-clock-jonaydan.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/O-clock-Falun/E04-SB01-revisions-cyno-clock-jonaydan/issues"
+  },
+  "homepage": "https://github.com/O-clock-Falun/E04-SB01-revisions-cyno-clock-jonaydan#readme",
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^5.1.0"
+  }
+}
