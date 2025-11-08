@@ -12,7 +12,7 @@ import dogs from './data/dogs.js';
 const app = express();
 
 // On peut configurer le port dans une constante
-const PORT = 3000;
+const PORT = 3001;
 
 // ! On indique à express que les contenus CSS, médias et JavaScript Front sont stockés dans le dossier `public` de notre projet
 app.use(express.static('public'));

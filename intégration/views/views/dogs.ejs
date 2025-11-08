@@ -3,30 +3,33 @@
     <div class="container">
         <div class="cards">
             <div class="card">
+                <% for (const dog of dogs) { %>
                 <div class="card-top">
-                    <img class="card-pic" alt="Image de chiots" src="/img/home.jpg" />
+            <img class="card-pic" alt="<%= dog.name %>" src="<%= dog.pic.replace('/images/', '/img/') %>" />
                 </div>
                 <div class="card-body">
-                    <p class="card-title"><a href="/details">Boby & Patoune</a></p>
+                    <p class="card-title"><a href="/details"><%= dog.name %></a></p>
                     <ul class="card-carac">
                         <li class="card-caracItem">
                             <span class="card-caracProp">Age :</span>
-                            8 mois tous les deux
+                            <%= dog.age %>
                         </li>
                         <li class="card-caracItem">
                             <span class="card-caracProp">Couleurs :</span>
-                            Noir & feu
+                            <%= dog.colors %>
                         </li>
                         <li class="card-caracItem">
                             <span class="card-caracProp">Signe particulier :</span>
-                            Très calins
+                            <%= dog.specialSign %>
+                            <%= dog.sign %>
                         </li>
                     </ul>
                 </div>
             </div>
+            <% }); %>
         </div> 
     </div> 
-    
+
 <%- include('partials/footer') %>
     
      
