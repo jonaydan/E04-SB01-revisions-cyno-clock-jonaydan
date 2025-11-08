@@ -4,7 +4,7 @@
 // Principalement express et nos modules à nous 
 import express from 'express';
 // On importera plus tard le module dogs
-
+import dogs from './data/dogs.js';
 /*============================
 * Configuration d'express
 *==============================*/
@@ -29,6 +29,11 @@ app.set('views', './views');
 // Route pour la page d'accueil
 app.get('/', (req, res) => {
     res.render('home');
+});
+
+// Route pour la page des chiots
+app.get('/dogs', (req, res) => {
+    res.render('dogs', { dogs });
 });
 
 /*============================
