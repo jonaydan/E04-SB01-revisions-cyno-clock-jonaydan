@@ -8,7 +8,7 @@
                         <img class="card-pic" alt="<%= dog.name %>" src="<%= dog.pic.replace('/images/', '/img/') %>" />
                     </div>
                     <div class="card-body">
-                        <p class="card-title"><a href="/details"><%= dog.name %></a></p>
+                        <p class="card-title"><a href="/dogs/<%= dog.url %>"><%= dog.name %></a></p>
                         <ul class="card-carac">
                             <li class="card-caracItem">
                                 <span class="card-caracProp">Age :</span>

@@ -35,7 +35,16 @@ app.get('/', (req, res) => {
 app.get('/dogs', (req, res) => {
     res.render('dogs', { dogs });
 });
-
+// Route pour le détail d'un chiot
+app.get('/dogs/:url', (req, res) => {
+    const dogUrl = req.params.url;
+    const dog = dogs.find(d => d.url === dogUrl);
+    if (dog) {
+        res.render('dog', { dog });
+    } else {
+        res.status(404).send('Chiot non trouvé');
+    }
+});
 /*============================
 * Lancement du serveur
 *==============================*/

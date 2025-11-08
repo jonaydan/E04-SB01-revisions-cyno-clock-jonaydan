@@ -1,0 +1,13 @@
+<%- include('partials/header') %>
+
+    <div class="container">
+        <div class="details">
+            <img class="details-pic" alt="<%= dog.name %>" src="<%= dog.pic.replace('/images/', '/img/') %>" />
+            <h2 class="details-title"><%= dog.name %></h2>
+            <% for (const paragraph of dog.story) { %>
+                <p class="details-p"><%= paragraph %></p>
+            <% } %>
+        </div>
+    </div>
+
+<%- include('partials/footer') %>
